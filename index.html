@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Game Development Studio - Creating immersive gaming experiences">
+    <title>NexusForge Studios | Game Development</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <span class="loader-text">LOADING</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">NexusForge</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#github">GitHub</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js" class="particles"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge">🎮 Game Development Studio</div>
+            <h1 class="hero-title">
+                Crafting <span class="gradient-text">Immersive</span><br>
+                Gaming Experiences
+            </h1>
+            <p class="hero-subtitle">
+                We bring your gaming visions to life with cutting-edge technology, 
+                stunning visuals, and unforgettable gameplay.
+            </p>
+            <div class="hero-cta">
+                <a href="#games" class="btn btn-primary magnetic">
+                    <span>Explore Games</span>
+                    <i class="fas fa-gamepad"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline magnetic">
+                    <span>Get in Touch</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section id="games" class="games-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Games</span></h2>
+                <p class="section-desc">Discover our latest creations that push the boundaries of gaming</p>
+            </div>
+            
+            <div class="games-grid">
+                <article class="game-card" data-tilt data-aos="fade-up" data-aos-delay="100">
+                    <div class="game-image">
+                        <img src="assets/game1.jpg" alt="Cyber Nexus">
+                        <div class="game-overlay">
+                            <span class="game-genre">Action RPG</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Cyber Nexus</h3>
+                        <p>A futuristic open-world adventure in a neon-lit dystopia</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                            <span><i class="fas fa-users"></i> 2.5M Players</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card" data-tilt data-aos="fade-up" data-aos-delay="200">
+                    <div class="game-image">
+                        <img src="assets/game2.jpg" alt="Shadow Realms">
+                        <div class="game-overlay">
+                            <span class="game-genre">Fantasy MMORPG</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Shadow Realms</h3>
+                        <p>Epic multiplayer battles in a dark fantasy universe</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-star"></i> 4.8</span>
+                            <span><i class="fas fa-users"></i> 1.8M Players</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card" data-tilt data-aos="fade-up" data-aos-delay="300">
+                    <div class="game-image">
+                        <img src="assets/game3.jpg" alt="Velocity Rush">
+                        <div class="game-overlay">
+                            <span class="game-genre">Racing</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Velocity Rush</h3>
+                        <p>High-octane racing through futuristic cityscapes</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-star"></i> 4.7</span>
+                            <span><i class="fas fa-users"></i> 3.2M Players</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Game Development</h3>
+                    <p>Full-cycle game development from concept to launch across all platforms</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Art & Design</h3>
+                    <p>Stunning 2D/3D art, character design, and immersive environments</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Audio Design</h3>
+                    <p>Epic soundtracks and immersive sound effects that captivate players</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-vr-cardboard"></i>
+                    </div>
+                    <h3>VR/AR Experiences</h3>
+                    <p>Next-gen virtual and augmented reality gaming experiences</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section id="github" class="github-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Open Source</span>
+                <h2 class="section-title">GitHub <span class="gradient-text">Projects</span></h2>
+            </div>
+            
+            <div class="github-content">
+                <!-- Profile Card -->
+                <div class="github-profile" data-aos="fade-right">
+                    <div class="profile-header">
+                        <img id="github-avatar" src="" alt="GitHub Avatar" class="profile-avatar">
+                        <div class="profile-info">
+                            <h3 id="github-name">Loading...</h3>
+                            <p id="github-bio" class="profile-bio"></p>
+                        </div>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span id="github-repos" class="stat-value">0</span>
+                            <span class="stat-label">Repos</span>
+                        </div>
+                        <div class="stat">
+                            <span id="github-followers" class="stat-value">0</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span id="github-following" class="stat-value">0</span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/mohitmakwana2005-creator" target="_blank" class="btn btn-github">
+                        <i class="fab fa-github"></i> View Profile
+                    </a>
+                </div>
+
+                <!-- Repositories -->
+                <div class="github-repos" data-aos="fade-left">
+                    <h3 class="repos-title">📦 Pinned Repositories</h3>
+                    <div id="repos-container" class="repos-grid">
+                        <!-- Repos will be loaded via JS -->
+                        <div class="repo-skeleton"></div>
+                        <div class="repo-skeleton"></div>
+                        <div class="repo-skeleton"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contribution Graph -->
+            <div class="contribution-section" data-aos="fade-up">
+                <h3 class="contrib-title">📊 Contribution Activity</h3>
+                <img src="https://ghchart.rshb.de/8b5cf6/mohitmakwana2005-creator" alt="GitHub Contribution Graph" class="contrib-graph">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Games Shipped</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number" data-count="10">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Awards Won</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What <span class="gradient-text">Players Say</span></h2>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"Absolutely mind-blowing graphics and gameplay. NexusForge has redefined what gaming can be!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=1" alt="Alex Chen">
+                            <div>
+                                <h4>Alex Chen</h4>
+                                <span>Pro Gamer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"The attention to detail in their games is unmatched. Every pixel tells a story."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=5" alt="Sarah Miller">
+                            <div>
+                                <h4>Sarah Miller</h4>
+                                <span>Gaming Journalist</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"Working with NexusForge was incredible. They brought our vision to life perfectly."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=8" alt="Marcus Johnson">
+                            <div>
+                                <h4>Marcus Johnson</h4>
+                                <span>Indie Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="nav-dots"></div>
+                    <button class="nav-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Let's Create <span class="gradient-text">Together</span></h2>
+                    <p>Have a project in mind? We'd love to hear about it. Drop us a message and let's bring your gaming vision to life.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@nexusforge.dev</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Silicon Valley, CA</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        <a href="https://github.com/mohitmakwana2005-creator" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" data-aos="fade-left">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder=" " required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary magnetic">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">NexusForge</span>
+                    </a>
+                    <p>Creating the future of gaming, one pixel at a time.</p>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexusForge Studios. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
